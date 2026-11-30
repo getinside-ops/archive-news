@@ -1,0 +1,664 @@
+{
+    "id": "afccb3e4205f",
+    "subject": "TEST - CYBER MONDAY | Passez en mode avion ✈️",
+    "date_rec": "30/11/2026 à 09:08",
+    "date_iso": "2026-11-30T09:08:12+01:00",
+    "sender": "French bee",
+    "date_arch": "30/11/2026 à 09:15",
+    "preheader": "🎁 Code promo BEEBEE5 : −5 % sur votre location de voiture avec BSP-Auto. Cyber Monday French bee : les petits prix sont encore là ! Si vous ne visualisez pas co...",
+    "reading_time": "2 min",
+    "audit": {
+        "subject_length": 0,
+        "subject_check": "Good",
+        "unsubscribe_found": true,
+        "link_count": 28,
+        "images_no_alt": 6
+    },
+    "crm": null,
+    "links": [
+        {
+            "index": 1,
+            "txt": "cliquez-ici",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izLQDLRRgbC2vA-Z6qGIciszpx9jf2j8V+c=/ACDgAWh0dHBzOi8vbGluay5uZRpAAHMuZnIiMABuY2gpEAA4ICABZS5jb20vbS92UrACZXcvMjA1MTkyLzUwNDQyNy9JNkVrYzlRMDJocUlCQzdSNUpwcXlxRE5CZVggIAJ3YWtoVlhsNjlvSklnOUxFPQ==",
+            "final_url": "https://link.news.frenchbee.com/m/view/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=?actId=~aiCwMTQYY4kxhTZDK0dqGv3h6l9jA_i1P9m-Xxct3OW5hlXIctPQtr1T65i2q_TwBx24fOTTwLYUc9te5wZNxiblfzsBuBYuwwZGG84c0GIqMjb5dLeirbg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izLQDLRRgbC2vA-Z6qGIciszpx9jf2j8V+c=/ACDgAWh0dHBzOi8vbGluay5uZRpAAHMuZnIiMABuY2gpEAA4ICABZS5jb20vbS92UrACZXcvMjA1MTkyLzUwNDQyNy9JNkVrYzlRMDJocUlCQzdSNUpwcXlxRE5CZVggIAJ3YWtoVlhsNjlvSklnOUxFPQ=="
+                },
+                {
+                    "status": 200,
+                    "url": "https://link.news.frenchbee.com/m/view/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=?actId=~aiCwMTQYY4kxhTZDK0dqGv3h6l9jA_i1P9m-Xxct3OW5hlXIctPQtr1T65i2q_TwBx24fOTTwLYUc9te5wZNxiblfzsBuBYuwwZGG84c0GIqMjb5dLeirbg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 2,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZjoLZiLMl43A=/",
+            "final_url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~aPDBvqzwk0Z5foeRr4EgKDirdzefJpZzQwS6duW7jGppbVCFoiVsuPlAipYq-TYm6FArJUylLc-IU7mJ9CG8-_F33vpMyOcft4oJhrfuUgoO42NWmxOrRpg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZjoLZiLMl43A=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~aPDBvqzwk0Z5foeRr4EgKDirdzefJpZzQwS6duW7jGppbVCFoiVsuPlAipYq-TYm6FArJUylLc-IU7mJ9CG8-_F33vpMyOcft4oJhrfuUgoO42NWmxOrRpg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 3,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZPVNOkG0sjew=/",
+            "final_url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~adabTotudbYspffZ1glqOjY4s9NTblcjT2YKDIxeZyCDXr3ks08k28kF5VqzLB-BaTRJ6rwucdfOsGALgFCy-01FcSaLSRECNjaWHrlRT3GxC2jxeohWW7g%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZPVNOkG0sjew=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~adabTotudbYspffZ1glqOjY4s9NTblcjT2YKDIxeZyCDXr3ks08k28kF5VqzLB-BaTRJ6rwucdfOsGALgFCy-01FcSaLSRECNjaWHrlRT3GxC2jxeohWW7g%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 4,
+            "txt": "Je réserve mon vol",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZyqPHkiduVlk=/",
+            "final_url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a3iobY-EGR5XkqxxuNIpX1Zw6vqaC0LdfkVJfB-StkTVxQ-6v1rUtOJUykFBJUP0z7dXVaxr548lo1XfDpg-E9wdr2UCuLQZ4lxYOcWuuXOcWF2WUXPGLuA%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZyqPHkiduVlk=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a3iobY-EGR5XkqxxuNIpX1Zw6vqaC0LdfkVJfB-StkTVxQ-6v1rUtOJUykFBJUP0z7dXVaxr548lo1XfDpg-E9wdr2UCuLQZ4lxYOcWuuXOcWF2WUXPGLuA%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 5,
+            "txt": "5%de réduction sur votre location de voiture avecB",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZNDQSll91k-U=/",
+            "final_url": "https://www.bsp-auto.com/corp2/?agence_id=13608",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZNDQSll91k-U=/"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aec534f480cb?actId=~ath3opA9ATp2KBDyCUtxB587y4IHyGQ5qcYLeZOSa3H1RVgx2YPnh2Y7ssW6R5EE3BTxLLk8cSNjPp-A4X8b_VTDE-eSqJvbu-EnBsIzYygUXFIDHEB3xoQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.bsp-auto.com/corp2/?agence_id=13608"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 6,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZH2uNnLmnEZs=/",
+            "final_url": "https://www.bsp-auto.com/corp2/?agence_id=13608",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZH2uNnLmnEZs=/"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aec534f480cb?actId=~ashUar5_5yqOYz7W0hL5ZbTTJNQxBLtbqWyA2II5InQ64T1qws8RlAoH_l1NGORIADm91vFPhgn_dCvx6rn2cKJEfQiyp3ozntLV4N6UA4_mJ3fFxsMWxeg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.bsp-auto.com/corp2/?agence_id=13608"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 7,
+            "txt": "J'en profite",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZGOjnAAplJyg=/",
+            "final_url": "https://www.bsp-auto.com/corp2/?agence_id=13608",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZGOjnAAplJyg=/"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aec534f480cb?actId=~ae4OPjbEMGr_UCK0xjeq-AXv19WJc378_3oaClXj39Ih5-_uqD8IM32DrFITb44YrFJ0NpG3vI-IgJ2xt957svoP2MiJuq7i6BApRJoLEmH5BZEgCN1rlmw%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.bsp-auto.com/corp2/?agence_id=13608"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 8,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ29aGGilGB7g=/",
+            "final_url": "https://www.bsp-auto.com/corp2/?agence_id=13608",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ29aGGilGB7g=/"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aec534f480cb?actId=~aoCiUgU-Ye_ROuFtwXzMqRCrf5hiMOF34ohdzcHwVZFj41MeA1MzDt-gJe6TQYRUlygB4PXjaAop0B0o06xC-6FhBUlJSt0nf2Qdx9GaAzPu6msyPaKkakw%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.bsp-auto.com/corp2/?agence_id=13608"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 9,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZgQl1l6c+ALk=/",
+            "final_url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~azkRudS-fs2CmGfLqwn3QHkUtrPVRsvI3-TE4x-MDC-hUqq82jslWJ597KXSP3VscbA_y_eOmQSqMb_CfutKwB0C7whgXpDaqvIpwL-hK_TLQatShmSD_Tg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZgQl1l6c+ALk=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~azkRudS-fs2CmGfLqwn3QHkUtrPVRsvI3-TE4x-MDC-hUqq82jslWJ597KXSP3VscbA_y_eOmQSqMb_CfutKwB0C7whgXpDaqvIpwL-hK_TLQatShmSD_Tg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 10,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ9Xzx5IoBSQE=/",
+            "final_url": "https://www.frenchbee.com/fr/new-york/paris-new-york?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a6BcnhXH3xiAeOLcJGVzEqd_zY0RfrUjKFbsKYNiZGm9yqVmE4Ku5pV7F4ieWnGJWOqcTa-ZaUY5jzA7ty05fIbeeUIEJV0i9Gns24rNs5eoU-fqnozzaog%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ9Xzx5IoBSQE=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr/new-york/paris-new-york?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a6BcnhXH3xiAeOLcJGVzEqd_zY0RfrUjKFbsKYNiZGm9yqVmE4Ku5pV7F4ieWnGJWOqcTa-ZaUY5jzA7ty05fIbeeUIEJV0i9Gns24rNs5eoU-fqnozzaog%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 11,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZHcDKhQKEeCU=/",
+            "final_url": "https://www.frenchbee.com/fr/trajets/vol-paris-san-francisco?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a8stWWFhsVAGAQiG1wNynqEVYfewbrcGbqXq6WQ5nwwKfFWUO1x3rOi2MhVZQXbGwvk5HtaPW-kXlfL9P_hWvnDCx98s7U3CYb0bz4d90BgLH_mxKYSvuZA%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZHcDKhQKEeCU=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr/trajets/vol-paris-san-francisco?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a8stWWFhsVAGAQiG1wNynqEVYfewbrcGbqXq6WQ5nwwKfFWUO1x3rOi2MhVZQXbGwvk5HtaPW-kXlfL9P_hWvnDCx98s7U3CYb0bz4d90BgLH_mxKYSvuZA%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 12,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZFiemcAOlwOE=/",
+            "final_url": "https://www.frenchbee.com/fr/miami/paris-miami?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~agzutluaIs7rAxhXiMkOWqr04UJlxtV9y7P6tUQAkxVS9dHuLQuLP2MjzT_3RjWcAVUJxOEP9HZpWvSPyohjSV7cciJ1KOxD-tI4nLsqq0DPHXW2X5voTGg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZFiemcAOlwOE=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr/miami/paris-miami?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~agzutluaIs7rAxhXiMkOWqr04UJlxtV9y7P6tUQAkxVS9dHuLQuLP2MjzT_3RjWcAVUJxOEP9HZpWvSPyohjSV7cciJ1KOxD-tI4nLsqq0DPHXW2X5voTGg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 13,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZe1uDUKuum+c=/",
+            "final_url": "https://www.frenchbee.com/fr/los-angeles/paris-los-angeles?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~ayRxeKimY-4qXLRJqz-R85xz84E6BpEAgLMTGvXC2gxOpJj5S04DWVW7ZxV53ds2Tsj1n3diPzot-u2vIVp8Va-mTeohBV4uFY_HpjTgusq_TqpekH2bJHQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZe1uDUKuum+c=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr/los-angeles/paris-los-angeles?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~ayRxeKimY-4qXLRJqz-R85xz84E6BpEAgLMTGvXC2gxOpJj5S04DWVW7ZxV53ds2Tsj1n3diPzot-u2vIVp8Va-mTeohBV4uFY_HpjTgusq_TqpekH2bJHQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 14,
+            "txt": "Voir toutes nos offres",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZg00gUuxZopw=/",
+            "final_url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~ahxQkYP5fTAg9Vv1NHojcdUinNW0MZio_I-IKSqNZSvCNMDP6lc3gsbXJHIhPk-ge8yPfYtRIwFRxbPL_aEsEs9mPK8p6muzIU4I_5GCYIGuHi_QpWDuPIQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZg00gUuxZopw=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~ahxQkYP5fTAg9Vv1NHojcdUinNW0MZio_I-IKSqNZSvCNMDP6lc3gsbXJHIhPk-ge8yPfYtRIwFRxbPL_aEsEs9mPK8p6muzIU4I_5GCYIGuHi_QpWDuPIQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 15,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ6yUvRr+PIK0=/",
+            "final_url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a_S6r_T1pFFPdhks6G8eAXxg0BP5TfuOb9rgJaZ4vCgN7-Lvm372vrJFyY-Cs9Ddgbb0l3sAapy-9ALYsk0vNn4X4q9oOJ7PbR9nsm7WcuWiH68sv0x6kxQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ6yUvRr+PIK0=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~a_S6r_T1pFFPdhks6G8eAXxg0BP5TfuOb9rgJaZ4vCgN7-Lvm372vrJFyY-Cs9Ddgbb0l3sAapy-9ALYsk0vNn4X4q9oOJ7PbR9nsm7WcuWiH68sv0x6kxQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 16,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZr-rYoDL+aF0=/",
+            "final_url": "https://www.linkedin.com/company/frenchbee?actId=~aGnGMoRlQy2SWnF2v0draAL_e5NyqtVbLlU6iMkOU0GUNhvqS7O4GXZ5NRajJVHXoQ43XsStCf0OWr5pIDbDCLDVEkQ4VedM1y6xeg5O16RIikLiadZwfUQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZr-rYoDL+aF0=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.linkedin.com/company/frenchbee?actId=~aGnGMoRlQy2SWnF2v0draAL_e5NyqtVbLlU6iMkOU0GUNhvqS7O4GXZ5NRajJVHXoQ43XsStCf0OWr5pIDbDCLDVEkQ4VedM1y6xeg5O16RIikLiadZwfUQ%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 17,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZEYj5n5pdoaE=/",
+            "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflyfrenchbee%2F%3FactId%3D%257EaBJcZqgKAtNfhJX-gCqQt8r6BdkOl8haITBID_W5Ti2YbgQ9ojTWL_wNBN08hP248dxAOhCO8SIh3WpO5p_6-kz89zzGvej2bJyS4FrWOtbILQNw-x-CJqw%253D%253D%26actCampaignType%3DCAMPAIGN_MAIL%26actSource%3D504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZEYj5n5pdoaE=/"
+                },
+                {
+                    "status": 302,
+                    "url": "https://www.facebook.com/flyfrenchbee/?actId=~aBJcZqgKAtNfhJX-gCqQt8r6BdkOl8haITBID_W5Ti2YbgQ9ojTWL_wNBN08hP248dxAOhCO8SIh3WpO5p_6-kz89zzGvej2bJyS4FrWOtbILQNw-x-CJqw%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                },
+                {
+                    "status": 400,
+                    "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fflyfrenchbee%2F%3FactId%3D%257EaBJcZqgKAtNfhJX-gCqQt8r6BdkOl8haITBID_W5Ti2YbgQ9ojTWL_wNBN08hP248dxAOhCO8SIh3WpO5p_6-kz89zzGvej2bJyS4FrWOtbILQNw-x-CJqw%253D%253D%26actCampaignType%3DCAMPAIGN_MAIL%26actSource%3D504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 18,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZzGhNrw3cn94=/",
+            "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2FFlyfrenchbee%2F%3FactId%3D%257EaMNzkFPxK5-c51xJcBqs1Nv5sd03vUZGoQ7yMzJG2sRfSLJnokAi2HceRHTufry0cl1Atl7p450J8cgs44b4SLDuF2_5RuOZ31qfb0EMdqXo7xLic7sm0pA%253D%253D%26actCampaignType%3DCAMPAIGN_MAIL%26actSource%3D504427&is_from_rle",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZzGhNrw3cn94=/"
+                },
+                {
+                    "status": 302,
+                    "url": "https://www.instagram.com/Flyfrenchbee/?actId=~aMNzkFPxK5-c51xJcBqs1Nv5sd03vUZGoQ7yMzJG2sRfSLJnokAi2HceRHTufry0cl1Atl7p450J8cgs44b4SLDuF2_5RuOZ31qfb0EMdqXo7xLic7sm0pA%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                },
+                {
+                    "status": 429,
+                    "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2FFlyfrenchbee%2F%3FactId%3D%257EaMNzkFPxK5-c51xJcBqs1Nv5sd03vUZGoQ7yMzJG2sRfSLJnokAi2HceRHTufry0cl1Atl7p450J8cgs44b4SLDuF2_5RuOZ31qfb0EMdqXo7xLic7sm0pA%253D%253D%26actCampaignType%3DCAMPAIGN_MAIL%26actSource%3D504427&is_from_rle"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 19,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ6oQveThrgmM=/",
+            "final_url": "https://www.threads.com/@flyfrenchbee?actId=~aW38WfEcCM_uiLhk3Mv4speTUG2rfD6V5rngtHOoVUBs7Gw1a0phtN7o1eZGVpBsjao6b05bh5dfE90ygTgJQaDJSMSOh9fq1R1SPA_kUB29HEED8Xdgeow%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ6oQveThrgmM=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.threads.com/@flyfrenchbee?actId=~aW38WfEcCM_uiLhk3Mv4speTUG2rfD6V5rngtHOoVUBs7Gw1a0phtN7o1eZGVpBsjao6b05bh5dfE90ygTgJQaDJSMSOh9fq1R1SPA_kUB29HEED8Xdgeow%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 20,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ0EacthM+D4M=/",
+            "final_url": "https://www.tiktok.com/@frenchbee?actId=~aPjuTEALwDjXt4o1w4sE1beJWQltFN5x8H89TWvd3xlEC4D4Ig0X6aRhYF2Qsf0dAcVdmjZmgCCEMsjG8iIRztdCP1RH0vSMlN6QaA34i62z6b4CKxcjyyA%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ0EacthM+D4M=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.tiktok.com/@frenchbee?actId=~aPjuTEALwDjXt4o1w4sE1beJWQltFN5x8H89TWvd3xlEC4D4Ig0X6aRhYF2Qsf0dAcVdmjZmgCCEMsjG8iIRztdCP1RH0vSMlN6QaA34i62z6b4CKxcjyyA%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 21,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZefYK-a97MnM=/",
+            "final_url": "https://www.youtube.com/c/Frenchbee?actId=~akQ-tO3eI68xFL00NLqGlmlXDLpjxzIEn6LonCenUOB4Z0RSslppRipxZAx17DbSCMVn2vun_QmuBChKlUhPWpz_JulKbvF73LB5kKvHeR4QzQFnoAd_lFg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZefYK-a97MnM=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.youtube.com/c/Frenchbee?actId=~akQ-tO3eI68xFL00NLqGlmlXDLpjxzIEn6LonCenUOB4Z0RSslppRipxZAx17DbSCMVn2vun_QmuBChKlUhPWpz_JulKbvF73LB5kKvHeR4QzQFnoAd_lFg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 22,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZXC92Xb2qLto=/",
+            "final_url": "https://api.whatsapp.com/send/?phone=33681532359&text=Envoyez+ce+message+pour+commencer+la+discussion+&type=phone_number&app_absent=0",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZXC92Xb2qLto=/"
+                },
+                {
+                    "status": 302,
+                    "url": "https://wa.me/33681532359?text=Envoyez%20ce%20message%20pour%20commencer%20la%20discussion%20&actId=~aBwSBa-B1zzpOi1ZgTc-dNXP20J8FN1conoqBfPlPMQK-pMAwo0LucjmjuzV8-2apP4Z_CEPpShchsRkswlxEp6RjYZK0Qg915vBynHfRhm7He1FEcr5Dbg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                },
+                {
+                    "status": 200,
+                    "url": "https://api.whatsapp.com/send/?phone=33681532359&text=Envoyez+ce+message+pour+commencer+la+discussion+&type=phone_number&app_absent=0"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 23,
+            "txt": "ici.",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZa2Ahl3ShoT8=/",
+            "final_url": "https://privacyportal-de.onetrust.com/webform/65382011-77ef-4043-bab7-e537c83ac110/812dc1e8-88eb-4703-a6e2-6c0679af288f?actId=~ai94WeP2Z5tsXn7e1qbtf7ScpLnv-OkPqv6VCqNfnOLn2OEIDXhyq6xbHs5JS3t-YMl76hSo_buFlp5RO_7RDdpHTWH5FECIz6Ia2B3cTAloC6iNdS5Sawg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZa2Ahl3ShoT8=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://privacyportal-de.onetrust.com/webform/65382011-77ef-4043-bab7-e537c83ac110/812dc1e8-88eb-4703-a6e2-6c0679af288f?actId=~ai94WeP2Z5tsXn7e1qbtf7ScpLnv-OkPqv6VCqNfnOLn2OEIDXhyq6xbHs5JS3t-YMl76hSo_buFlp5RO_7RDdpHTWH5FECIz6Ia2B3cTAloC6iNdS5Sawg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 24,
+            "txt": "dpo@frenchbee.com",
+            "original_url": "mailto:dpo@frenchbee.com?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all",
+            "final_url": "mailto:dpo@frenchbee.com?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all",
+            "domain": "",
+            "is_tracking": false,
+            "is_secure": false,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": "Error",
+                    "url": "mailto:dpo@frenchbee.com?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 25,
+            "txt": ".",
+            "original_url": "mailto:dpo@frenchbee.com?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all",
+            "final_url": "mailto:dpo@frenchbee.com?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all",
+            "domain": "",
+            "is_tracking": false,
+            "is_secure": false,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": "Error",
+                    "url": "mailto:dpo@frenchbee.com?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 26,
+            "txt": "https://www.frenchbee.com/fr/politique-protection-",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZmZFLWDKSJo8=/",
+            "final_url": "https://www.frenchbee.com/fr/politique-protection-donnees?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~aVZOPcTaP4ycIVKD36AiiHAi7XxKPz41hGAzuRPI9htmmlpp1UbG7BSz7tHkQqHLE5Y7dgeo4qNrSSFY3OYLBiUBL0nB7nZbbiIK7ZhoSqY0oEzCJJPHFeg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZmZFLWDKSJo8=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr/politique-protection-donnees?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~aVZOPcTaP4ycIVKD36AiiHAi7XxKPz41hGAzuRPI9htmmlpp1UbG7BSz7tHkQqHLE5Y7dgeo4qNrSSFY3OYLBiUBL0nB7nZbbiIK7ZhoSqY0oEzCJJPHFeg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        },
+        {
+            "index": 27,
+            "txt": "vous désinscrire",
+            "original_url": "https://link.news.frenchbee.com/",
+            "final_url": "https://link.news.frenchbee.com/",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": true
+        },
+        {
+            "index": 28,
+            "txt": "",
+            "original_url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ02dpP8v-U1s=/",
+            "final_url": "https://www.frenchbee.com/fr/elue-marque-de-lannee-2026?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~azP1mG9cP-dp-ebrQHTAUCCEH8Ha0fwtFqnbeg64gAMfi08tHPxMkN2MmJi2QkK0mj_jUWz9uF-0tRVcRsjvIDPfxu33jnMbPvUrA3mtFPd4RY2WHbuXmRg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427",
+            "domain": "link.news.frenchbee.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 307,
+                    "url": "https://link.news.frenchbee.com/m/ml/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/TtKzdm+4izJsQSWfjkeOjwjBHcrEnhTZ02dpP8v-U1s=/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.frenchbee.com/fr/elue-marque-de-lannee-2026?utm_medium=email&utm_source=newsletter&utm_campaign=11-2026_frenchbee_fr_261130-cyber-monday-nl_ory-all&actId=~azP1mG9cP-dp-ebrQHTAUCCEH8Ha0fwtFqnbeg64gAMfi08tHPxMkN2MmJi2QkK0mj_jUWz9uF-0tRVcRsjvIDPfxu33jnMbPvUrA3mtFPd4RY2WHbuXmRg%3D%3D&actCampaignType=CAMPAIGN_MAIL&actSource=504427"
+                }
+            ],
+            "audit_date": "2026-11-30 09:15:50"
+        }
+    ],
+    "detected_pixels": [
+        {
+            "url": "https://link.news.frenchbee.com/m/opening/205192/504427/I6Ekc9Q02hqIBC7R5JpqyqDNBeowakhVXl69oJIg9LE=/transpix.gif",
+            "status": "Integration: OK",
+            "domain": "link.news.frenchbee.com",
+            "is_gtinsi": false,
+            "warnings": [],
+            "has_issues": false
+        },
+        {
+            "url": "https://pixel.gtinsi.de/6aec534f57624",
+            "status": "Integration: OK",
+            "domain": "pixel.gtinsi.de",
+            "is_gtinsi": true,
+            "warnings": [],
+            "has_issues": false
+        }
+    ],
+    "failed_images_count": 0
+}
