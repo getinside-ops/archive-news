@@ -102,3 +102,8 @@ def copy_assets(output_dir):
         if os.path.exists(dest_fonts):
             shutil.rmtree(dest_fonts)
         shutil.copytree(src_fonts, dest_fonts)
+
+    # Page 404 de GitHub Pages : HTML statique, sans variable Jinja.
+    src_404 = os.path.join(os.getcwd(), 'templates', '404.html')
+    if os.path.exists(src_404):
+        shutil.copy(src_404, os.path.join(output_dir, '404.html'))
