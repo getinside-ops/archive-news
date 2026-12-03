@@ -1,0 +1,855 @@
+{
+    "id": "48488023711f",
+    "subject": "🎄 Ce Noël, offrons un peu de chaleur à nos aînés",
+    "date_rec": "02/12/2026 à 16:32",
+    "date_iso": "2026-12-02T16:32:25+00:00",
+    "sender": "Greenweez.com",
+    "date_arch": "03/12/2026 à 08:18",
+    "preheader": "Composez un colis solidaire avec les Petits Frères des Pauvres, avant le 20 décembre Consultez-le en ligne Cagnotte : 13.43€ Statut Essentiel Marque Greenweez N...",
+    "reading_time": "3 min",
+    "audit": {
+        "subject_length": 0,
+        "subject_check": "Good",
+        "unsubscribe_found": true,
+        "link_count": 35,
+        "images_no_alt": 2
+    },
+    "crm": null,
+    "links": [
+        {
+            "index": 1,
+            "txt": "Consultez-le en ligne",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=X8QSF3b_kP9QbAK_5iFnmj2gr5cgDneluNF-zGDDmyRBl8T599BA5guAfZ2FCUo0ncqlsesq-haxDRYC8QE",
+            "final_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=X8QSF3b_kP9QbAK_5iFnmj2gr5cgDneluNF-zGDDmyRBl8T599BA5guAfZ2FCUo0ncqlsesq-haxDRYC8QE",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 200,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=X8QSF3b_kP9QbAK_5iFnmj2gr5cgDneluNF-zGDDmyRBl8T599BA5guAfZ2FCUo0ncqlsesq-haxDRYC8QE"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 2,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=duG2pvpD2hTL8_nC7yFUGQ3_VO-82j1AvUzkSUMJ9fvjmvwJdqa77xeJ0SB0h_zkXLmKaLFvA-Qup4N1AGw",
+            "final_url": "https://www.greenweez.com/?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=LKHg94bmiHgDmOkigQILzuk3JNOpdKh8WoK3AJlc0RLus0hQgWroWHUOGgRgeo_FInxyYwhh9260q2PE80rUQMxVrX2LL4&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=duG2pvpD2hTL8_nC7yFUGQ3_VO-82j1AvUzkSUMJ9fvjmvwJdqa77xeJ0SB0h_zkXLmKaLFvA-Qup4N1AGw"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=LKHg94bmiHgDmOkigQILzuk3JNOpdKh8WoK3AJlc0RLus0hQgWroWHUOGgRgeo_FInxyYwhh9260q2PE80rUQMxVrX2LL4&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 3,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Q4DBigvnrGQH0Vx0qCEw-YL_r9KpErIiBIIRVPTIBIj2HT_rODIFNuraIpdiN-QFhKbA0OFV2svoDpvSJv4",
+            "final_url": "https://www.greenweez.com/mon-compte/programme-de-fidelite?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=dStdbFEvErxsbX19je6B8Z5TTu1FMnkSvzGne%2BvluI8WxvaFsFUJvJo5u0W8HJ9jF7WGAKMOG9y1oAFwtSyqaALZ_0Jdda&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Q4DBigvnrGQH0Vx0qCEw-YL_r9KpErIiBIIRVPTIBIj2HT_rODIFNuraIpdiN-QFhKbA0OFV2svoDpvSJv4"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/mon-compte/programme-de-fidelite?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=dStdbFEvErxsbX19je6B8Z5TTu1FMnkSvzGne%2BvluI8WxvaFsFUJvJo5u0W8HJ9jF7WGAKMOG9y1oAFwtSyqaALZ_0Jdda&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 4,
+            "txt": "Cagnotte : 13.43€",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=qrigPrrELRp9jJrCKCFdvGL7Ho1bhJ-Zn_uAGdvbRNP4e_cD5hkI6zX4pWmE-Ve-DnhSxbxWn4NSScOrgAU",
+            "final_url": "https://www.greenweez.com/mon-compte/ma-cagnotte?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=fM1fQZowfLr8E7Q4T6bwl0HvSnMjIPura1yhCyEFdgtU%2B7G1TDQXFMT2o9ar_5bJWVZxuMY4TuzbPMI5G8hJ0M9rftvff3&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=qrigPrrELRp9jJrCKCFdvGL7Ho1bhJ-Zn_uAGdvbRNP4e_cD5hkI6zX4pWmE-Ve-DnhSxbxWn4NSScOrgAU"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/mon-compte/ma-cagnotte?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=fM1fQZowfLr8E7Q4T6bwl0HvSnMjIPura1yhCyEFdgtU%2B7G1TDQXFMT2o9ar_5bJWVZxuMY4TuzbPMI5G8hJ0M9rftvff3&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 5,
+            "txt": "Statut Essentiel",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Q4DBigvnrGQH0Vx0qCEw-YL_r9KpErIiBIIRVPTIBIj2HT_rODIFNuraIpdiN-QFhKbA0OFV2svoDpvSJv4",
+            "final_url": "https://www.greenweez.com/mon-compte/programme-de-fidelite?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=dStdbFEvErxsbX19je6B8Z5TTu1FMnkSvzGne%2BvluI8WxvaFsFUJvJo5u0W8HJ9jF7WGAKMOG9y1oAFwtSyqaALZ_0Jdda&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Q4DBigvnrGQH0Vx0qCEw-YL_r9KpErIiBIIRVPTIBIj2HT_rODIFNuraIpdiN-QFhKbA0OFV2svoDpvSJv4"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/mon-compte/programme-de-fidelite?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=header_logo_cagnotte&m_i=dStdbFEvErxsbX19je6B8Z5TTu1FMnkSvzGne%2BvluI8WxvaFsFUJvJo5u0W8HJ9jF7WGAKMOG9y1oAFwtSyqaALZ_0Jdda&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 6,
+            "txt": "Marque Greenweez",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=M_FYnu_UmUTqgF-FhCGiPhb1NL3ONc4AP-6aJRrchEygOC03jcBKHNIv2MW51IHNEB0nn-ni_1CFUSI4hjE",
+            "final_url": "https://www.greenweez.com/categorie/les-produits-greenweez?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=G3e172gG8gU9aKgno5P9N2K2hhlHrA7MgqQC3kkNQy8jPMvJMP3gmKCc1qUHmKyXGx2cCS0IxAnyEBB4aVcbT0YPCiuGGe&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=M_FYnu_UmUTqgF-FhCGiPhb1NL3ONc4AP-6aJRrchEygOC03jcBKHNIv2MW51IHNEB0nn-ni_1CFUSI4hjE"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/categorie/les-produits-greenweez?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=G3e172gG8gU9aKgno5P9N2K2hhlHrA7MgqQC3kkNQy8jPMvJMP3gmKCc1qUHmKyXGx2cCS0IxAnyEBB4aVcbT0YPCiuGGe&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 7,
+            "txt": "Noël",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=mr8r09TXifLSyAUPKiED06of2sRFcohiAOJDTpEw6mcgeWjwhmwGzPwaannUPOtlqMbMa_uo-xJooTARp0g",
+            "final_url": "https://www.greenweez.com/recherche/f/promotions?enPromo=true&mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=V5aV3h2_tPa0YicvCSo_kM_UGShhAoAFadKyTDZFnNYM3d66EnvKM7Ur7TCsslXxp53fEsBucBLBjqYCtDcUUVgF6mVVVn&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=mr8r09TXifLSyAUPKiED06of2sRFcohiAOJDTpEw6mcgeWjwhmwGzPwaannUPOtlqMbMa_uo-xJooTARp0g"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/recherche/f/promotions?enPromo=true&mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=V5aV3h2_tPa0YicvCSo_kM_UGShhAoAFadKyTDZFnNYM3d66EnvKM7Ur7TCsslXxp53fEsBucBLBjqYCtDcUUVgF6mVVVn&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 8,
+            "txt": "épicerie",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=9Kpx0nhSA1mMiZ6pByEzLW1tPhxjtqbJ-h4UIPvIbPZ8cmEeIqz0wXC-s8nT9vXx_Xvli29Me2x1zP3Wk14",
+            "final_url": "https://www.greenweez.com/categorie/epicerie-salee?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=HvLQZCjS16w3YG_pmZdTh3FnPsUtCktlTgo0jKBhFectJlhgxWEyf9Dt4_%2Bu1716QEg%2Bfk8cB6U_pIr9%2BX5JObhBVALHHd&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=9Kpx0nhSA1mMiZ6pByEzLW1tPhxjtqbJ-h4UIPvIbPZ8cmEeIqz0wXC-s8nT9vXx_Xvli29Me2x1zP3Wk14"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/categorie/epicerie-salee?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=HvLQZCjS16w3YG_pmZdTh3FnPsUtCktlTgo0jKBhFectJlhgxWEyf9Dt4_%2Bu1716QEg%2Bfk8cB6U_pIr9%2BX5JObhBVALHHd&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 9,
+            "txt": "beauté & hygiène",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=KmB4JA56SfTGZYQI5CHx0ZCPtoFomKUbyIzA_U80wbt81VzCN5hx0xwtXVlBQz4Aj9BExRZNp_oGLNcjaKA",
+            "final_url": "https://www.greenweez.com/categorie/beaute-hygiene?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=NcWyoeQ7Txk8CmN8odICyusA2zT2UuryiUlDUa2Yy8CQ1fDW%2BKhbz_1eHHHJLU7QUe5gAiCDjZCGUZDZ8_%2BDmpSua4NNNl&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=KmB4JA56SfTGZYQI5CHx0ZCPtoFomKUbyIzA_U80wbt81VzCN5hx0xwtXVlBQz4Aj9BExRZNp_oGLNcjaKA"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.greenweez.com/categorie/beaute-hygiene?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=menu_onglets&m_i=NcWyoeQ7Txk8CmN8odICyusA2zT2UuryiUlDUa2Yy8CQ1fDW%2BKhbz_1eHHHJLU7QUe5gAiCDjZCGUZDZ8_%2BDmpSua4NNNl&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 10,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ",
+            "final_url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/69c4f58636104"
+                },
+                {
+                    "status": 200,
+                    "url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 11,
+            "txt": "Chère Madame, Cher Monsieur,Pour plus de 2 million",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ",
+            "final_url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/69c4f58636104"
+                },
+                {
+                    "status": 200,
+                    "url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 12,
+            "txt": "Ensemble, mobilisons-nous pour leur apporter la ch",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ",
+            "final_url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/69c4f58636104"
+                },
+                {
+                    "status": 200,
+                    "url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 13,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ",
+            "final_url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/69c4f58636104"
+                },
+                {
+                    "status": 200,
+                    "url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 14,
+            "txt": "Il sera remis en main propre par nos bénévoles à u",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ",
+            "final_url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/69c4f58636104"
+                },
+                {
+                    "status": 200,
+                    "url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 15,
+            "txt": "Je compose mon colis",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ",
+            "final_url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8Y0EGi2qLpd6LEMXLSH2EB1VBteDjGawIeE4E11MQipaei9UnitgJwxhMD1Sd3n2Z1E2BBADYn0OU8fTkJQ"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/69c4f58636104"
+                },
+                {
+                    "status": 200,
+                    "url": "https://colisdenoel.petitsfreresdespauvres.fr/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 16,
+            "txt": "Grâce à votre générosité, la solitude laissera pla",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=cMOTEy_ZFOAurjPXRiETk3WBYL5wMbQmptCWWchJBGXVkcQ4y-Lo1h8iXUt0WC6AzpEhu9r6AQGh0oxDpks",
+            "final_url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/~mon-don?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyNA1XpIpD52ATQ7EQqSLNC4XtP3Q2_zeeCcmv2ec-8yvD5Dj_ON2I8Zyl7R0btutXfn1nPDd7FvZMrxT-bRykVBdhpNjNv_K24W-jHAa8OYGSWAdzh7LnlqsaNRM5sDZHJY1potPS1S_RIdw5nBBa_G7rhss2u1KjFVbdN1YH2-yQ&utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&_cv=1",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=cMOTEy_ZFOAurjPXRiETk3WBYL5wMbQmptCWWchJBGXVkcQ4y-Lo1h8iXUt0WC6AzpEhu9r6AQGh0oxDpks"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aeb3b44950f1"
+                },
+                {
+                    "status": 303,
+                    "url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                },
+                {
+                    "status": 200,
+                    "url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/~mon-don?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyNA1XpIpD52ATQ7EQqSLNC4XtP3Q2_zeeCcmv2ec-8yvD5Dj_ON2I8Zyl7R0btutXfn1nPDd7FvZMrxT-bRykVBdhpNjNv_K24W-jHAa8OYGSWAdzh7LnlqsaNRM5sDZHJY1potPS1S_RIdw5nBBa_G7rhss2u1KjFVbdN1YH2-yQ&utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&_cv=1"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 17,
+            "txt": "Je fais un don",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=cMOTEy_ZFOAurjPXRiETk3WBYL5wMbQmptCWWchJBGXVkcQ4y-Lo1h8iXUt0WC6AzpEhu9r6AQGh0oxDpks",
+            "final_url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/~mon-don?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyNA1XpIpD52ATQ7EQqSLNC4XtP3Q2_zeeCcmv2ec-8yvD5Dj_ON2I8Zyl7R0btutXfn1nPDd7FvZMrxT-bRykVBdhpNjNv_K24W-jHAa8OYGSWAdzh7LnlqsaNRM5sDZHJY1potPS1S_RIdw5nBBa_G7rhss2u1KjFVbdN1YH2-yQ&utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&_cv=1",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=cMOTEy_ZFOAurjPXRiETk3WBYL5wMbQmptCWWchJBGXVkcQ4y-Lo1h8iXUt0WC6AzpEhu9r6AQGh0oxDpks"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aeb3b44950f1"
+                },
+                {
+                    "status": 303,
+                    "url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                },
+                {
+                    "status": 200,
+                    "url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/~mon-don?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyNA1XpIpD52ATQ7EQqSLNC4XtP3Q2_zeeCcmv2ec-8yvD5Dj_ON2I8Zyl7R0btutXfn1nPDd7FvZMrxT-bRykVBdhpNjNv_K24W-jHAa8OYGSWAdzh7LnlqsaNRM5sDZHJY1potPS1S_RIdw5nBBa_G7rhss2u1KjFVbdN1YH2-yQ&utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&_cv=1"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 18,
+            "txt": "Merci du fond du cœur pour votre engagement à nos ",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=cMOTEy_ZFOAurjPXRiETk3WBYL5wMbQmptCWWchJBGXVkcQ4y-Lo1h8iXUt0WC6AzpEhu9r6AQGh0oxDpks",
+            "final_url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/~mon-don?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyNA1XpIpD52ATQ7EQqSLNC4XtP3Q2_zeeCcmv2ec-8yvD5Dj_ON2I8Zyl7R0btutXfn1nPDd7FvZMrxT-bRykVBdhpNjNv_K24W-jHAa8OYGSWAdzh7LnlqsaNRM5sDZHJY1potPS1S_RIdw5nBBa_G7rhss2u1KjFVbdN1YH2-yQ&utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&_cv=1",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=cMOTEy_ZFOAurjPXRiETk3WBYL5wMbQmptCWWchJBGXVkcQ4y-Lo1h8iXUt0WC6AzpEhu9r6AQGh0oxDpks"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aeb3b44950f1"
+                },
+                {
+                    "status": 303,
+                    "url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/?utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&amount=2500&frequency=once"
+                },
+                {
+                    "status": 200,
+                    "url": "https://faireundon.petitsfreresdespauvres.fr/colis-de-noel/~mon-don?ns_ira_cr_arg=IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyNA1XpIpD52ATQ7EQqSLNC4XtP3Q2_zeeCcmv2ec-8yvD5Dj_ON2I8Zyl7R0btutXfn1nPDd7FvZMrxT-bRykVBdhpNjNv_K24W-jHAa8OYGSWAdzh7LnlqsaNRM5sDZHJY1potPS1S_RIdw5nBBa_G7rhss2u1KjFVbdN1YH2-yQ&utm_campaign=26COLIS&utm_source=GI-GREENWEEZ&utm_medium=CPM&_cv=1"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 19,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Op6Uor-0o4bIL1qyFiHyhFmusxaOP8cih5UK-I0vDbTokiczq59uV-wUwwqVbPFD7NMl5Hwo5Pr61RJy888",
+            "final_url": "https://www.donenconfiance.org/",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Op6Uor-0o4bIL1qyFiHyhFmusxaOP8cih5UK-I0vDbTokiczq59uV-wUwwqVbPFD7NMl5Hwo5Pr61RJy888"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aeb3f9a170d8"
+                },
+                {
+                    "status": 302,
+                    "url": "https://email.petitsfreresdespauvres.fr/optiext/optiextension.dll?ID=vHKv2BCL91JQe32aBTgMb_m83qLqYHI8aPx4L5zY1wIisjeLS6oNyramhmBOEugYwG9uDqCIotZnlLhrFrDExQvrrJYbvU"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.donenconfiance.org/"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 20,
+            "txt": "Don en Confiance est un organisme indépendant qui ",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Op6Uor-0o4bIL1qyFiHyhFmusxaOP8cih5UK-I0vDbTokiczq59uV-wUwwqVbPFD7NMl5Hwo5Pr61RJy888",
+            "final_url": "https://www.donenconfiance.org/",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Op6Uor-0o4bIL1qyFiHyhFmusxaOP8cih5UK-I0vDbTokiczq59uV-wUwwqVbPFD7NMl5Hwo5Pr61RJy888"
+                },
+                {
+                    "status": 302,
+                    "url": "https://gtinsi.de/6aeb3f9a170d8"
+                },
+                {
+                    "status": 302,
+                    "url": "https://email.petitsfreresdespauvres.fr/optiext/optiextension.dll?ID=vHKv2BCL91JQe32aBTgMb_m83qLqYHI8aPx4L5zY1wIisjeLS6oNyramhmBOEugYwG9uDqCIotZnlLhrFrDExQvrrJYbvU"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.donenconfiance.org/"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 21,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=CbF6md5tsNiDgKrYMyHWcKnk9jv0XKgTpe2jlxq3Lrigh-RJsMGzfMEGm410Ui2R3e9yOrNf-3xFuzKCYxE",
+            "final_url": "https://fr-fr.facebook.com/login/?next=https%3A%2F%2Ffr-fr.facebook.com%2Fgreenweezcom%2F",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=CbF6md5tsNiDgKrYMyHWcKnk9jv0XKgTpe2jlxq3Lrigh-RJsMGzfMEGm410Ui2R3e9yOrNf-3xFuzKCYxE"
+                },
+                {
+                    "status": 302,
+                    "url": "https://fr-fr.facebook.com/greenweezcom/"
+                },
+                {
+                    "status": 400,
+                    "url": "https://fr-fr.facebook.com/login/?next=https%3A%2F%2Ffr-fr.facebook.com%2Fgreenweezcom%2F"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 22,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=PiSC0mIOR18l09GrOSGr01VqU0p76ipS8HfYtI4caU0tLG3U1IZ5wj1AXJBvcUI_eAcQEukAllbf9EcPXXE",
+            "final_url": "https://www.youtube.com/channel/UCnBiMmu-9ps56IJwueh4qKw",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=PiSC0mIOR18l09GrOSGr01VqU0p76ipS8HfYtI4caU0tLG3U1IZ5wj1AXJBvcUI_eAcQEukAllbf9EcPXXE"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.youtube.com/channel/UCnBiMmu-9ps56IJwueh4qKw"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 23,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=G6aceIlcc04h302W6SFj3IjbSbYTuJcDhjqeudgIOq5TI3C9iOAXOOiw7YPtw5GPt_LQbDmIhBmq0p6gpcs",
+            "final_url": "https://www.tiktok.com/@greenweez?lang=fr",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=G6aceIlcc04h302W6SFj3IjbSbYTuJcDhjqeudgIOq5TI3C9iOAXOOiw7YPtw5GPt_LQbDmIhBmq0p6gpcs"
+                },
+                {
+                    "status": 200,
+                    "url": "https://www.tiktok.com/@greenweez?lang=fr"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 24,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=ohaKbCRSSltbpwMslCFsdK18-n8_AjEz18sPl09flXNaGlx3SBaWCNdyMqbhZXuqcE4yDwSgJBm4EVkYhMI",
+            "final_url": "https://fr.pinterest.com/greenweez/",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=ohaKbCRSSltbpwMslCFsdK18-n8_AjEz18sPl09flXNaGlx3SBaWCNdyMqbhZXuqcE4yDwSgJBm4EVkYhMI"
+                },
+                {
+                    "status": 308,
+                    "url": "https://www.pinterest.fr/greenweez/"
+                },
+                {
+                    "status": 200,
+                    "url": "https://fr.pinterest.com/greenweez/"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 25,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=7N9JJ-nuLHeaQGtEKSFLZK2kEND5TCJqjwbiBuo9rjEEGYjHFu4HW98Pb9-VQbECOpGCl8em_aoepVhP0XQ",
+            "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgreenweez%2F%3Fhl%3Dfr&is_from_rle",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=7N9JJ-nuLHeaQGtEKSFLZK2kEND5TCJqjwbiBuo9rjEEGYjHFu4HW98Pb9-VQbECOpGCl8em_aoepVhP0XQ"
+                },
+                {
+                    "status": 302,
+                    "url": "https://www.instagram.com/greenweez/?hl=fr"
+                },
+                {
+                    "status": 429,
+                    "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fgreenweez%2F%3Fhl%3Dfr&is_from_rle"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 26,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=HGcy46lryzw3BKlfaCEjJlHe4sVFxfa7wmhkgMFbhNZzp2UH0Kuuu3NxaA5bheLahCkyiXz1wpJ6OrVKRVE",
+            "final_url": "https://www.greenweez.com?mtm_campaign=260131_nl_samedi&c=260131_nl_samedi&mtm_group=CRM_Email&af_channel=email&shortlink=vwq7l3u8&af_xp=custom&af_reengagement_window=30d&mtm_medium=email&source_caller=ui&af_dp=greenweez%3A%2F%2F&is_retargeting=true&mtm_content=code_app_unique&onelink_id=uCQO&mtm_source=email-adhoc&pid=email-adhoc",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=HGcy46lryzw3BKlfaCEjJlHe4sVFxfa7wmhkgMFbhNZzp2UH0Kuuu3NxaA5bheLahCkyiXz1wpJ6OrVKRVE"
+                },
+                {
+                    "status": 301,
+                    "url": "https://greenweez.onelink.me/uCQO/vwq7l3u8?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer_app"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com?mtm_campaign=260131_nl_samedi&c=260131_nl_samedi&mtm_group=CRM_Email&af_channel=email&shortlink=vwq7l3u8&af_xp=custom&af_reengagement_window=30d&mtm_medium=email&source_caller=ui&af_dp=greenweez%3A%2F%2F&is_retargeting=true&mtm_content=code_app_unique&onelink_id=uCQO&mtm_source=email-adhoc&pid=email-adhoc"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 27,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=HGcy46lryzw3BKlfaCEjJlHe4sVFxfa7wmhkgMFbhNZzp2UH0Kuuu3NxaA5bheLahCkyiXz1wpJ6OrVKRVE",
+            "final_url": "https://www.greenweez.com?mtm_campaign=260131_nl_samedi&c=260131_nl_samedi&mtm_group=CRM_Email&af_channel=email&shortlink=vwq7l3u8&af_xp=custom&af_reengagement_window=30d&mtm_medium=email&source_caller=ui&af_dp=greenweez%3A%2F%2F&is_retargeting=true&mtm_content=code_app_unique&onelink_id=uCQO&mtm_source=email-adhoc&pid=email-adhoc",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=HGcy46lryzw3BKlfaCEjJlHe4sVFxfa7wmhkgMFbhNZzp2UH0Kuuu3NxaA5bheLahCkyiXz1wpJ6OrVKRVE"
+                },
+                {
+                    "status": 301,
+                    "url": "https://greenweez.onelink.me/uCQO/vwq7l3u8?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer_app"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com?mtm_campaign=260131_nl_samedi&c=260131_nl_samedi&mtm_group=CRM_Email&af_channel=email&shortlink=vwq7l3u8&af_xp=custom&af_reengagement_window=30d&mtm_medium=email&source_caller=ui&af_dp=greenweez%3A%2F%2F&is_retargeting=true&mtm_content=code_app_unique&onelink_id=uCQO&mtm_source=email-adhoc&pid=email-adhoc"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 28,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=peDoQle0iMrqpGTtFCHZ9xUfHmKEjFeCLYXtGLp3ObY6CJu3mv0-0yOlRtTxJ6-QKxYSmwb3YObzMb7guiM",
+            "final_url": "https://fr.trustpilot.com/review/www.greenweez.com?utm_medium=Trustbox&amp;utm_source=EmailNewsletter2",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=peDoQle0iMrqpGTtFCHZ9xUfHmKEjFeCLYXtGLp3ObY6CJu3mv0-0yOlRtTxJ6-QKxYSmwb3YObzMb7guiM"
+                },
+                {
+                    "status": 403,
+                    "url": "https://fr.trustpilot.com/review/www.greenweez.com?utm_medium=Trustbox&amp;utm_source=EmailNewsletter2"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 29,
+            "txt": "Je me désinscris",
+            "original_url": "https://prm.greenweez.com/",
+            "final_url": "https://prm.greenweez.com/",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": true
+        },
+        {
+            "index": 30,
+            "txt": "Je me désinscris",
+            "original_url": "https://prm.greenweez.com/",
+            "final_url": "https://prm.greenweez.com/",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": true
+        },
+        {
+            "index": 31,
+            "txt": "Confidentialité",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=FDFLNhUeLj2ljIDeXiFcAwJSjuF3AeX14K845CmzMnqZcBxjx3PJ2291CK_Y9wGsL94RSSd1cPm-I8G3UtVO84MyIipeqq6pUnxN5ZMO",
+            "final_url": "https://www.greenweez.com/protection-donnees.html?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=%2B9RYvsPD88QCEAuEgr_DScy9lbV3GXXh1WtNUdtG5_A3resR4p5BwSaoEjwOUviF5GLrU12awfRuUOO2_DB4Oj50WVk%2B%2BT&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=FDFLNhUeLj2ljIDeXiFcAwJSjuF3AeX14K845CmzMnqZcBxjx3PJ2291CK_Y9wGsL94RSSd1cPm-I8G3UtVO84MyIipeqq6pUnxN5ZMO"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/protection-donnees.html?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=%2B9RYvsPD88QCEAuEgr_DScy9lbV3GXXh1WtNUdtG5_A3resR4p5BwSaoEjwOUviF5GLrU12awfRuUOO2_DB4Oj50WVk%2B%2BT&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 32,
+            "txt": "FAQ",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8gOq8jdIb40gCO4xDCGrMq_007595sBdzyKDP9mUEwUTCerMlGmn5SJu66ojSdia3T2d7mGxcQiQ3LE98RoI0X5p1ZI7cNzUWE79hxdr",
+            "final_url": "https://www.greenweez.com/customer-service?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=G3ealtf3IPAaaxwbSLNonY8zY4jLyDrSMGZUbxhyYozBK4ffZ7CQYHumL7fHnnb35uWS7Bsl8lLtb2yg1S6IpW2AzKOGG1&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8gOq8jdIb40gCO4xDCGrMq_007595sBdzyKDP9mUEwUTCerMlGmn5SJu66ojSdia3T2d7mGxcQiQ3LE98RoI0X5p1ZI7cNzUWE79hxdr"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/customer-service?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=G3ealtf3IPAaaxwbSLNonY8zY4jLyDrSMGZUbxhyYozBK4ffZ7CQYHumL7fHnnb35uWS7Bsl8lLtb2yg1S6IpW2AzKOGG1&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 33,
+            "txt": "CGV",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=pe42jDd-1-pCcxH7_iFnuujkzk7Y7l5uvq6CBWJZ_sAsWIsdC_EGN4Vy9lU2Pwyv7szgPQGWFYeTU6j4u_ERZOYbgL9jb1vMH1u5gDEb",
+            "final_url": "https://www.greenweez.com/conditions-generales.html?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=Za5ZZOEinLxveTv1bhr3_iMkoky_XkRlnnths_Wjnxcvu_i5KIW%2BQvLKdz5YTBQKo55Wnz%2BMppbeQrwn9gNdFHhsWVCZZV&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=pe42jDd-1-pCcxH7_iFnuujkzk7Y7l5uvq6CBWJZ_sAsWIsdC_EGN4Vy9lU2Pwyv7szgPQGWFYeTU6j4u_ERZOYbgL9jb1vMH1u5gDEb"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/conditions-generales.html?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=Za5ZZOEinLxveTv1bhr3_iMkoky_XkRlnnths_Wjnxcvu_i5KIW%2BQvLKdz5YTBQKo55Wnz%2BMppbeQrwn9gNdFHhsWVCZZV&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 34,
+            "txt": "le service client",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8gOq8jdIb40gCO4xDCGrMq_007595sBdzyKDP9mUEwUTCerMlGmn5SJu66ojSdia3T2d7mGxcQiQ3LE98RoI0X5p1ZI7cNzUWE79hxdr",
+            "final_url": "https://www.greenweez.com/customer-service?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=G3ealtf3IPAaaxwbSLNonY8zY4jLyDrSMGZUbxhyYozBK4ffZ7CQYHumL7fHnnb35uWS7Bsl8lLtb2yg1S6IpW2AzKOGG1&M_BT=224857880399",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 302,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=8gOq8jdIb40gCO4xDCGrMq_007595sBdzyKDP9mUEwUTCerMlGmn5SJu66ojSdia3T2d7mGxcQiQ3LE98RoI0X5p1ZI7cNzUWE79hxdr"
+                },
+                {
+                    "status": 403,
+                    "url": "https://www.greenweez.com/customer-service?mtm_source=email-adhoc&mtm_medium=email&mtm_campaign=261216_nl_jeudi_petitsfreresdespauvres_sepx_0_0&mtm_group=CRM_Email&pid=email-adhoc&af_channel=email&c=261216_nl_jeudi_petitsfreresdespauvres&is_retargeting=true&mtm_content=footer&m_i=G3ealtf3IPAaaxwbSLNonY8zY4jLyDrSMGZUbxhyYozBK4ffZ7CQYHumL7fHnnb35uWS7Bsl8lLtb2yg1S6IpW2AzKOGG1&M_BT=224857880399"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        },
+        {
+            "index": 35,
+            "txt": "",
+            "original_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Ye0DACNa0tpocuTL6iGp3etRSeSrEX0HtWyWPYPQYhuJCpJYTp2Tq7ZYOpk6lcYnpp-mUAkFA-NjdvRSeqCVaCbLdFU27T_mdIXa8DuW",
+            "final_url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Ye0DACNa0tpocuTL6iGp3etRSeSrEX0HtWyWPYPQYhuJCpJYTp2Tq7ZYOpk6lcYnpp-mUAkFA-NjdvRSeqCVaCbLdFU27T_mdIXa8DuW",
+            "domain": "prm.greenweez.com",
+            "is_tracking": false,
+            "is_secure": true,
+            "is_dev": false,
+            "is_unsubscribe": false,
+            "redirect_chain": [
+                {
+                    "status": 200,
+                    "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=Ye0DACNa0tpocuTL6iGp3etRSeSrEX0HtWyWPYPQYhuJCpJYTp2Tq7ZYOpk6lcYnpp-mUAkFA-NjdvRSeqCVaCbLdFU27T_mdIXa8DuW"
+                }
+            ],
+            "audit_date": "2026-12-03 08:17:56"
+        }
+    ],
+    "detected_pixels": [
+        {
+            "url": "https://prm.greenweez.com/optiext/optiextension.dll?ID=9JJGaCxQECziNWDntSHuXkRCRD1HT_Yt29hBLfXhuaraQbD0gcy5Ud5f8w9QeC-NM8QFuuRKzmog3vZxqDg",
+            "status": "Integration: OK",
+            "domain": "prm.greenweez.com",
+            "is_gtinsi": false,
+            "warnings": [],
+            "has_issues": false
+        }
+    ],
+    "failed_images_count": 0
+}
